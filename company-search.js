@@ -46,7 +46,9 @@
 
   function show(text) {
     if (window.marked && window.DOMPurify) {
-      resultEl.innerHTML = DOMPurify.sanitize(marked.parse(text));
+      // '**문장**①'처럼 번호가 바로 붙으면 마크다운이 굵게 처리하지 못해서 미리 <strong>으로 바꾼다.
+      const bold = text.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+      resultEl.innerHTML = DOMPurify.sanitize(marked.parse(bold));
     } else {
       resultEl.textContent = text;
     }
