@@ -1,0 +1,20 @@
+/* 기업 검색 탭 (사이트 다른 화면에 영향이 없도록 #company-search 안에서만 적용) */
+#company-search .search-box { position: relative; width: 100%; max-width: 360px; }
+#company-search .search-box input { width: 100%; padding: 10px; box-sizing: border-box; font-size: 16px; }
+#company-search .dropdown { position: absolute; top: 100%; left: 0; right: 0; margin: 0; padding: 0;
+  list-style: none; background: #fff; border: 1px solid #ddd; max-height: 240px;
+  overflow-y: auto; z-index: 10; }
+#company-search .dropdown li { padding: 10px; cursor: pointer; }
+#company-search .dropdown li:hover { background: #f0f4ff; }
+#company-search .dropdown .empty { color: #999; cursor: default; }
+#company-search .result { margin-top: 24px; padding: 16px; background: #f7f7f7; border-radius: 6px;
+  line-height: 1.6; overflow-x: auto; }
+#company-search .result table { border-collapse: collapse; width: 100%; margin: 8px 0; }
+#company-search .result th, #company-search .result td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+#company-search .result th { background: #eee; white-space: nowrap; }
+#company-search .result h2 { margin: 28px 0 8px; padding-bottom: 6px; border-bottom: 2px solid #dde3f5; font-size: 20px; }
+#company-search .result h2:first-child { margin-top: 0; }
+#company-search .result h3 { margin: 20px 0 6px; font-size: 16px; }
+#company-search .result hr { border: 0; border-top: 1px solid #ddd; margin: 28px 0 0; }
+#company-search .result blockquote { margin: 8px 0; padding: 8px 14px; background: #fff; border-left: 4px solid #c7d2fe; color: #333; }
+#company-search .result blockquote p { margin: 4px 0; }
