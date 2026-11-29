@@ -1,20 +1,23 @@
-/* 기업 검색 탭 (사이트 다른 화면에 영향이 없도록 #company-search 안에서만 적용) */
-#company-search .search-box { position: relative; width: 100%; max-width: 360px; }
-#company-search .search-box input { width: 100%; padding: 10px; box-sizing: border-box; font-size: 16px; }
-#company-search .dropdown { position: absolute; top: 100%; left: 0; right: 0; margin: 0; padding: 0;
-  list-style: none; background: #fff; border: 1px solid #ddd; max-height: 240px;
-  overflow-y: auto; z-index: 10; }
-#company-search .dropdown li { padding: 10px; cursor: pointer; }
-#company-search .dropdown li:hover { background: #f0f4ff; }
-#company-search .dropdown .empty { color: #999; cursor: default; }
-#company-search .result { margin-top: 24px; padding: 16px; background: #f7f7f7; border-radius: 6px;
-  line-height: 1.6; overflow-x: auto; }
-#company-search .result table { border-collapse: collapse; width: 100%; margin: 8px 0; }
-#company-search .result th, #company-search .result td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
-#company-search .result th { background: #eee; white-space: nowrap; }
-#company-search .result h2 { margin: 28px 0 8px; padding-bottom: 6px; border-bottom: 2px solid #dde3f5; font-size: 20px; }
+/* 기업 검색 탭: 사이트 색 변수(--bg, --line 등)를 그대로 써서 다크 모드에서도 맞게 보이도록 함 */
+#company-search .search-box { position: relative; max-width: 420px; display: grid; gap: 6px; }
+#company-search .search-box .lab { font-size: 14px; font-weight: 500; }
+#company-search .dropdown { position: absolute; top: 100%; left: 0; right: 0; margin: 4px 0 0; padding: 0;
+  list-style: none; background: var(--bg); border: 1px solid var(--line); border-radius: 6px;
+  max-height: 260px; overflow-y: auto; z-index: 10; }
+#company-search .dropdown li { padding: 10px 12px; cursor: pointer; font-size: 15px; }
+#company-search .dropdown li:hover { background: var(--accent-soft); color: var(--accent); }
+#company-search .dropdown .empty { color: var(--muted); cursor: default; }
+#company-search .dropdown .empty:hover { background: transparent; color: var(--muted); }
+#company-search .result { margin-top: 24px; padding: 20px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--surface); color: var(--muted); font-size: 15px; overflow-x: auto; }
+#company-search .result h2 { margin: 28px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line);
+  color: var(--ink); font: 700 20px/1.4 var(--sans); }
 #company-search .result h2:first-child { margin-top: 0; }
-#company-search .result h3 { margin: 20px 0 6px; font-size: 16px; }
-#company-search .result hr { border: 0; border-top: 1px solid #ddd; margin: 28px 0 0; }
-#company-search .result blockquote { margin: 8px 0; padding: 8px 14px; background: #fff; border-left: 4px solid #c7d2fe; color: #333; }
+#company-search .result h3 { margin: 20px 0 6px; color: var(--ink); font: 700 16px/1.4 var(--sans); }
+#company-search .result table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 14px; }
+#company-search .result th, #company-search .result td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; }
+#company-search .result th { background: var(--bg); color: var(--ink); white-space: nowrap; }
+#company-search .result hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0 0; }
+#company-search .result blockquote { margin: 8px 0; padding: 8px 14px; background: var(--bg);
+  border-left: 4px solid var(--accent); color: var(--ink); }
 #company-search .result blockquote p { margin: 4px 0; }
