@@ -10,14 +10,16 @@
 #company-search .dropdown .empty:hover { background: transparent; color: var(--muted); }
 #company-search .result { margin-top: 24px; padding: 20px; border: 1px solid var(--line); border-radius: 8px;
   background: var(--surface); color: var(--muted); font-size: 15px; overflow-x: auto; }
-#company-search .result h2 { margin: 28px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line);
+#company-search .md-body h2 { margin: 28px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line);
   color: var(--ink); font: 700 20px/1.4 var(--sans); }
-#company-search .result h2:first-child { margin-top: 0; }
-#company-search .result h3 { margin: 20px 0 6px; color: var(--ink); font: 700 16px/1.4 var(--sans); }
-#company-search .result table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 14px; }
-#company-search .result th, #company-search .result td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; }
-#company-search .result th { background: var(--bg); color: var(--ink); white-space: nowrap; }
-#company-search .result hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0 0; }
-#company-search .result blockquote { margin: 8px 0; padding: 8px 14px; background: var(--bg);
+#company-search .md-body h2:first-child { margin-top: 0; }
+#company-search .md-body h3 { margin: 20px 0 6px; color: var(--ink); font: 700 16px/1.4 var(--sans); }
+#company-search .md-body table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 14px; }
+#company-search .md-body th, #company-search .md-body td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; }
+#company-search .md-body th { background: var(--bg); color: var(--ink); white-space: nowrap; }
+#company-search .md-body hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0 0; }
+#company-search .md-body blockquote { margin: 8px 0; padding: 8px 14px; background: var(--bg);
   border-left: 4px solid var(--accent); color: var(--ink); }
-#company-search .result blockquote p { margin: 4px 0; }
+#company-search .md-body blockquote p { margin: 4px 0; }
+/* 합격자 디자인(passers.css)으로 그릴 때: 추천 카드의 합격자 패널과 같은 글자색·크기를 쓴다 */
+#company-search .result.has-passers { color: var(--ink); font-size: 16px; line-height: 1.65; }
