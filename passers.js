@@ -42,6 +42,10 @@
       ["어학", language],
       ["자격증 / 수상 / 활동", `${show(p.cert_count)} / ${show(p.award_count)} / ${show(p.activity_count)}`],
     ];
+    // 지원 공고: 한 건이면 글자로, 같은 합격자가 여러 공고에 연결돼 있으면 건수와 목록으로 보여 준다.
+    const recs = (p.recruitments && p.recruitments.length) ? p.recruitments : (p.recruitment_title ? [{ title: p.recruitment_title }] : []);
+    if (recs.length === 1) rows.splice(1, 0, ["지원 공고", recs[0].title]);
+    else if (recs.length > 1) rows.splice(1, 0, [`지원 공고 ${recs.length}건`, h("div", {}, recs.map((r) => h("div", {}, r.title || r.id)))]);
     if (p.similar_points && p.similar_points.length) rows.push(["나와 비슷한 점", p.similar_points.join(", ")]);
     return h("dl", { class: "ps-spec" }, rows.map(([label, value]) => [h("dt", {}, label), h("dd", {}, value)]));
   }
