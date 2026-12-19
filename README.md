@@ -199,15 +199,11 @@ API 키는 서버 함수(`api/`)에만 있고 브라우저로 내려가지 않�
 4. main 브랜치는 실제 사이트로, 그 외 브랜치(test 등)는 Preview 주소로 배포됩니다.
 
 ## API 형식
-- `POST /api/recommend`
-  - 요청: `desired_role`(필수), `employment_type`, `location`, `data_mode`, `university`, `major`, `gpa`, `gpa_scale`, `language_type`, `language_score`, `cert_count`, `award_count`, `activity_count` 등
-  - 응답: `{ mode, checked_at, warnings, jobs: [ { index, job_id, title, company_name, d_day, passer_note, ... } ] }`. 후보가 없으면 `{ jobs: [], message }`
-- `POST /api/passers`
-  - 요청: `recruitment_id`(공고번호) + 위와 같은 스펙 항목
-  - 응답: `{ data, markdown }`. `data`는 합격자 목록과 자소서 JSON, `markdown`은 합격자 자료가 없을 때의 안내 문구
-- `POST /api/company-passers`
-  - 요청: `company_id`(예: `company/1696583`), `company_name`
-  - 응답: `{ markdown }`. 합격자 자료가 없으면 빈 문자열
+| API | 요청 | 응답 |
+|---|---|---|
+| `POST /api/recommend` | `desired_role`(필수), `employment_type`, `location`, `data_mode`, `university`, `major`, `gpa`, `gpa_scale`, `language_type`, `language_score`, `cert_count`, `award_count`, `activity_count` 등 | `{ mode, checked_at, warnings, jobs: [ { index, job_id, title, company_name, d_day, passer_note, ... } ] }`<br>후보가 없으면 `{ jobs: [], message }` |
+| `POST /api/passers` | `recruitment_id`(공고번호) + 위와 같은 스펙 항목 | `{ data, markdown }`<br>`data`: 합격자 목록과 자소서 JSON<br>`markdown`: 합격자 자료가 없을 때의 안내 문구 |
+| `POST /api/company-passers` | `company_id`(예: `company/1696583`), `company_name` | `{ markdown }`<br>합격자 자료가 없으면 빈 문자열 |
     
 ## 한계
 - 공고 상세요강이 이미지라 모집분야와 담당업무를 수집하지 못합니다. 화면에는 "미확인"으로 표시됩니다.
