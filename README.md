@@ -108,7 +108,7 @@ python3 -m http.server 8000
 직무와 스펙을 한 번 입력하면 공고 5건이 카드로 나오고, 카드의 **합격자 정보 보기** 버튼을 누르면 합격자 스펙·자소서·전문가 총평·첨삭을 볼 수 있습니다.
 가고 싶은 기업이 정해져 있다면 **기업 검색**에서 기업별 합격자 정보를 바로 볼 수 있습니다.
 
-**사이트:** https://job-recommender-c4dohi3st-keys-projects-fa24eb97.vercel.app
+**사이트:** https://job-recommender-ten.vercel.app/
 ```
 브라우저(index.html) ─POST→ /api/recommend        ─→ Dify 추천 앱          ─→ 공고 카드 5건(JSON)
                     ├POST→ /api/passers          ─→ Dify 합격자 앱        ─→ 합격자 정보(JSON) ─→ passers.js가 화면으로 그림
