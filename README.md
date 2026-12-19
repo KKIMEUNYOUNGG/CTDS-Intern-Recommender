@@ -14,14 +14,15 @@ API 키는 서버 함수(`api/`)에만 있고 브라우저로 내려가지 않�
 | 파일 | 역할 | 담당 |
 |---|---|---|
 | `index.html` | 입력 폼, 추천 카드, 설명 섹션 | 은영 |
-| `api/recommend.js` | 추천 앱 호출 (입력 검증, 결과 JSON 반환) | 은영 |
-| `api/passers.js` | 합격자 앱 호출 (공고번호는 숫자만 허용) | 은영 |
 | `api/_dify.js` | 두 함수가 같이 쓰는 Dify 호출 코드 | 은영 |
+| `api/company-passers.js` | 기업별 합격자 검색 호출 코드 | 은영 | 
+| `api/passers.js` | 합격자 앱 호출 (공고번호는 숫자만 허용) | 은영 |
+| `api/recommend.js` | 추천 앱 호출 (입력 검증, 결과 JSON 반환) | 은영 |
+| `assets/pipeline.png` | 프로젝트 파이프라인 그림 | 공용 |
 | `passers.js` | 합격자 정보 패널: JSON을 화면으로 그림 | 서현 |
 | `passers.css` | 합격자 정보 패널 스타일 (`.ps-*`) | 서현 |
 | `company-search.js` | 기업별 합격자 정보 검색, 패널: JSON을 화면으로 그림 | 서현 |
 | `company-search.css` | 기업별 합격자 정보 검색, 패널 스타일 (`.ps-*`) | 서현 |
-| `assets/pipeline.png` | 설명 섹션의 파이프라인 그림 | 공용 |
 | `vercel.json` | 서버 함수 실행 시간(60초) 설정 | 공용 |
 | `companies.json` | 기업명, ID 목록 | 공용 |
 
