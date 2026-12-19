@@ -1,4 +1,4 @@
-﻿<<<RECORD_START>>>
+﻿﻿<<<RECORD_START>>>
 
 [DATA_TYPE]
 passed_qa
