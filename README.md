@@ -6,6 +6,7 @@
 ```
 브라우저(index.html) ─POST→ /api/recommend ─→ Dify 추천 앱 ─→ 공고 카드 5건(JSON)
                     └POST→ /api/passers   ─→ Dify 합격자 앱 ─→ 합격자 정보(JSON) ─→ passers.js가 화면으로 그림
+                    └POST→ /api/company-passers   ─→ Dify 기업별 합격자 앱 ─→ 원하는 기업 검색 ─→ 합격자 정보(JSON) ─→ company-search.js가 화면으로 그림
 ```
 
 API 키는 서버 함수(`api/`)에만 있고 브라우저로 내려가지 않습니다.
